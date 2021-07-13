@@ -12,3 +12,5 @@
 ![image](https://user-images.githubusercontent.com/13162784/125306098-d19e3180-e326-11eb-84cc-1c61d52a5a07.png)
 
 ![image](https://user-images.githubusercontent.com/13162784/125308562-eb407880-e328-11eb-8191-53ef8fa46194.png)
+
+Add simple class to log events
