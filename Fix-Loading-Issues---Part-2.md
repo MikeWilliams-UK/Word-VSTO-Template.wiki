@@ -1,6 +1,6 @@
 # Fix Loading Issues #2
 
-Running code in project $/PostBuild/FullyQualifyAssemblyLocation solves the issue of splattering the dlls around
+Running code in project $/FullyQualifyAssemblyLocation solves the issue of splattering the dlls around
 
 The code in this project has been adapted from a soultion presented by Microsoft at
 https://docs.microsoft.com/en-us/visualstudio/vsto/deploying-an-office-solution-by-using-windows-installer?view=vs-2019
