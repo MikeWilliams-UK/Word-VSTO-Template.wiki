@@ -6,4 +6,6 @@ If I save a document based on this template to my OneDrive folder I get this whe
 
 I have added my OneDrive folder into my Trusted Location in Word, but this has not suceeded.
 
+![image](https://user-images.githubusercontent.com/13162784/125608778-9778848c-6fa5-4e4d-a566-3559bfe91d04.png)
+
 This is yet to be solved!
