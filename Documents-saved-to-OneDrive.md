@@ -20,7 +20,7 @@ And tick "Allow Trusted Locations on my network"
 
 ![image](https://user-images.githubusercontent.com/13162784/125633865-501ba0f3-fb40-466a-b57c-aaced1429b12.png)
 
-You get this error message if you forget to tick the above.
+You get this error message if you forget to tick "Allow Trusted Locations on my network" in the above.
 
 ![image](https://user-images.githubusercontent.com/13162784/125609276-45af706c-b31b-4cc9-b38f-d2682bcaf919.png)
 
