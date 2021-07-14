@@ -8,4 +8,7 @@ I have added my OneDrive folder into my Trusted Location in Word, but this has n
 
 ![image](https://user-images.githubusercontent.com/13162784/125608778-9778848c-6fa5-4e4d-a566-3559bfe91d04.png)
 
+If I try to add the https variant of my onedrive folder https://domain-my.sharepoint.com/personal/mike_domain/Documents/Documents I get this error message.
+
+
 This is yet to be solved!
