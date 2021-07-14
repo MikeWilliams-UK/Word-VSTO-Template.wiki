@@ -27,3 +27,5 @@ into this by prefixing the filename of the vsto with it's path
     </property> 
 </Properties> 
 ```
+
+Running of the exe built $/FullyQualifyAssemblyLocation is now integrated in as a PostBuild Event of MyFirstTemplate
