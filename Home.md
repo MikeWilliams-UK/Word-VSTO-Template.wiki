@@ -1,13 +1,13 @@
 # Welcome to the Word-VSTO-Template wiki!
 
-[[Creating the Project]]
+[[1. Creating the Project]]
 
-[[Running the project]]
+[[2. Running the project]]
 
-[[Loading Documents]]
+[[3. Loading Documents]]
 
-[[Fix Loading Issues - Part 1]]
+[[4.1. Fix Loading Issues - Part 1]]
 
-[[Fix Loading Issues - Part 2]]
+[[4.2. Fix Loading Issues - Part 2]]
 
-[[Documents saved to OneDrive]]
+[[5. Documents saved to OneDrive]]
