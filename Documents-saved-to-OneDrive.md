@@ -8,7 +8,9 @@ I have added my OneDrive folder into my Trusted Location in Word, but this has n
 
 ![image](https://user-images.githubusercontent.com/13162784/125609418-b3bb7c67-71d2-42f4-a267-1c67285f3b9b.png)
 
-A bit more research lead me to this, you have to add the https variant of your OneDrive
+The above did not work!
+
+A bit more research lead me to the fact that you have to add the **https** variant of your OneDrive, not the mount point (C:\Users\Mike\OneDrive - domain\Documents)
 
 i.e. https variant of my onedrive folder https://domain-my.sharepoint.com/personal/mike_domain/Documents/Documents
 
