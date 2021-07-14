@@ -34,3 +34,5 @@ All I need to do now is automate the setting of registry keys in the installer
   * Value: "Date" REG_SZ = "07/14/2021 14:39"
   * Value: "Description" REG_SZ = "My OneDrive"
   * Value: "Path" REG_SZ = "https://domain-my.sharepoint.com/personal/mike_domain/Documents/Documents"
+
+The value for the Path ought to be able to be gelaned from scanning the registry key HKEY_CURRENT_USER\SOFTWARE\SyncEngines\Providers\OneDrive for entries where LibaryType is "personal" and adding each unique UrlNamespace which is found and not already present in the existing Trusted Locations
