@@ -22,5 +22,15 @@ You get this error message if you forget to tick the above.
 
 ![image](https://user-images.githubusercontent.com/13162784/125609276-45af706c-b31b-4cc9-b38f-d2682bcaf919.png)
 
-
 Last problem is now solved!
+
+All I need to do now is automate the setting of registry keys in the installer
+
+* HKEY_CURRENT_USER\SOFTWARE\Microsoft\Office\16.0\Word\Security\Trusted Locations
+  * Value: "AllowNetworkLocations" DWORD = 1
+
+* HKEY_CURRENT_USER\SOFTWARE\Microsoft\Office\16.0\Word\Security\Trusted Locations\Location{n} - where {n} is next in sequence
+  * Value: "AllowSubfolders" REG_DWORD = 1
+  * Value: "Date" REG_SZ = "07/14/2021 14:39"
+  * Value: "Description" REG_SZ = "My OneDrive"
+  * Value: "Path" REG_SZ = "https://domain-my.sharepoint.com/personal/mike_domain/Documents/Documents"
